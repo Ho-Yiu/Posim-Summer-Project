@@ -34,6 +34,8 @@ https://www.overleaf.com/read/qvtxsfcgsvkv#9fed78
 The report describes the statistical models, theoretical results, MCMC
 methodology, simulation experiments, and application in detail.
 
+For a summary of the project report, I recommend reading the slides I provided in the folder, which covers the main approach and the findings of the project!
+
 ## Reproducing the results
 
 The scripts in `Code and simulation results/` contain the exact code used
